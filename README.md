@@ -1,6 +1,6 @@
-# Dashboard CoC-5 H+60 (Publik)
+# CoC5-Dashboard-Jambi
 
-Halaman statis dashboard ringkasan Report Harian No Inet PSB 60 Hari Terakhir (CoC-5 H+60).
+Dashboard publik ringkasan Report Harian No Inet PSB 60 Hari Terakhir (CoC-5 H+60) untuk wilayah Jambi.
 Hanya memuat ringkasan agregat; tidak memuat data pelanggan, nomor inet, atau link ke sheet privat.
 
 Diperbarui otomatis oleh job server `h60-report` setelah report harian selesai.
