@@ -187,29 +187,29 @@
 
   
     <div class="kpi-row">
-      <div class="kpi kpi-blue">
+      <div class="kpi kpi-blue" data-fv="total">
         <div class="kpi-label">Total No Inet</div>
         <div class="kpi-num">3.001</div>
         <div class="kpi-sub">PSB COMPWORK · 60 Hari Terakhir</div>
       </div>
-      <div class="kpi kpi-green">
+      <div class="kpi kpi-green" data-fv="online">
         <div class="kpi-label">Online</div>
         <div class="kpi-num">2.703</div>
         <div class="kpi-sub">90,1% dari total</div>
       </div>
-      <div class="kpi kpi-red">
+      <div class="kpi kpi-red" data-fv="ohi_invalid">
         <div class="kpi-label">ONT Not Online</div>
         <div class="kpi-num">268</div>
         <div class="kpi-sub">8,9% dari total</div>
       </div>
-      <div class="kpi kpi-amber">
+      <div class="kpi kpi-amber" data-fv="flagged">
         <div class="kpi-label">Perlu Ditindaklanjuti</div>
         <div class="kpi-num">897</div>
         <div class="kpi-sub">29,9% dari total · baris unik</div>
         <div class="kpi-detail">
-          <div><span>OHI Lemah (&lt; −23)</span><b>243</b></div>
-          <div><span>Service Usage Tidak Digunakan</span><b>45</b></div>
-          <div><span>Single SSID Belum Sesuai</span><b>676</b></div>
+          <div data-fv="ohi_lemah"><span>OHI Lemah (&lt; −23)</span><b>243</b></div>
+          <div data-fv="usage_low"><span>Service Usage Tidak Digunakan</span><b>45</b></div>
+          <div data-fv="ssid_belum"><span>Single SSID Belum Sesuai</span><b>676</b></div>
         </div>
       </div>
     </div>
@@ -223,12 +223,12 @@
         <div class="seg" style="width:8.930356547817395%;background:#D64545" title="ONT Not Online"></div>
       </div>
       <div class="legend">
-        <div class="lg"><i style="background:#2E9E5B"></i><span>Sesuai</span><b>1.407 <small>46,9%</small></b></div>
-        <div class="lg"><i style="background:#E8A317"></i><span>Di Luar Rentang</span><b>1.326 <small>44,2%</small></b></div>
-        <div class="lg sub"><span>· Terlalu Kuat (&gt; −18)</span><b>1.083</b></div>
-        <div class="lg sub"><span>· Lemah (&lt; −23)</span><b>243</b></div>
-        <div class="lg"><i style="background:#D64545"></i><span>ONT Not Online</span><b>268 <small>8,9%</small></b></div>
-        <div class="lg sub"><span>· Dying Gasp / Stop</span><b>243</b></div><div class="lg sub"><span>· LOS / Stop</span><b>19</b></div><div class="lg sub"><span>· Offline / Stop</span><b>4</b></div><div class="lg sub"><span>· Unknown</span><b>1</b></div><div class="lg sub"><span>· - / Stop</span><b>1</b></div>
+        <div class="lg" data-fv="ohi_ok"><i style="background:#2E9E5B"></i><span>Sesuai</span><b>1.407 <small>46,9%</small></b></div>
+        <div class="lg" data-fv="ohi_out"><i style="background:#E8A317"></i><span>Di Luar Rentang</span><b>1.326 <small>44,2%</small></b></div>
+        <div class="lg sub" data-fv="ohi_kuat"><span>· Terlalu Kuat (&gt; −18)</span><b>1.083</b></div>
+        <div class="lg sub" data-fv="ohi_lemah"><span>· Lemah (&lt; −23)</span><b>243</b></div>
+        <div class="lg" data-fv="ohi_invalid"><i style="background:#D64545"></i><span>ONT Not Online</span><b>268 <small>8,9%</small></b></div>
+        <div class="lg sub" data-fv="ohi_invalid"><span>· Dying Gasp / Stop</span><b>243</b></div><div class="lg sub" data-fv="ohi_invalid"><span>· LOS / Stop</span><b>19</b></div><div class="lg sub" data-fv="ohi_invalid"><span>· Offline / Stop</span><b>4</b></div><div class="lg sub" data-fv="ohi_invalid"><span>· Unknown</span><b>1</b></div><div class="lg sub" data-fv="ohi_invalid"><span>· - / Stop</span><b>1</b></div>
       </div>
     </div>
     
@@ -239,15 +239,15 @@
         <div class="seg" style="width:1.4995001666111296%;background:#E8A317" title="Tidak Digunakan"></div>
       </div>
       <div class="legend">
-        <div class="lg"><i style="background:#2E9E5B"></i><span>Digunakan</span><b>2.956 <small>98,5%</small></b></div>
-        <div class="lg"><i style="background:#E8A317"></i><span>Tidak Digunakan</span><b>45 <small>1,5%</small></b></div>
+        <div class="lg" data-fv="usage_ok"><i style="background:#2E9E5B"></i><span>Digunakan</span><b>2.956 <small>98,5%</small></b></div>
+        <div class="lg" data-fv="usage_low"><i style="background:#E8A317"></i><span>Tidak Digunakan</span><b>45 <small>1,5%</small></b></div>
       </div>
       <div class="note-box">
-        <div class="note-title">Rincian Tidak Digunakan <b>45</b></div>
-        <div class="mini-row strong"><span>ONT Not Online</span><b>14</b></div>
-        <div class="mini-row sub"><span>· Dying Gasp / Stop</span><b>11</b></div><div class="mini-row sub"><span>· LOS / Stop</span><b>3</b></div>
-        <div class="mini-row"><span>Online / Stop</span><b>2</b></div>
-        <div class="mini-row"><span>Online + Total Usage &lt; 1 MB</span><b>29</b></div>
+        <div class="note-title" data-fv="usage_low">Rincian Tidak Digunakan <b>45</b></div>
+        <div class="mini-row strong" data-fv="usage_low_ont"><span>ONT Not Online</span><b>14</b></div>
+        <div class="mini-row sub" data-fv="usage_low_ont"><span>· Dying Gasp / Stop</span><b>11</b></div><div class="mini-row sub" data-fv="usage_low_ont"><span>· LOS / Stop</span><b>3</b></div>
+        <div class="mini-row" data-fv="usage_low_stop"><span>Online / Stop</span><b>2</b></div>
+        <div class="mini-row" data-fv="usage_low_online"><span>Online + Total Usage &lt; 1 MB</span><b>29</b></div>
         
       </div>
     </div>
@@ -262,19 +262,19 @@
       </div>
       <div class="ssid-grid">
         <div class="ssid-box green-box">
-          <div class="ssid-head"><span>Sesuai</span><b>1.967 <small>65,5%</small></b></div>
-          <div class="kv"><span>Sukses · Saat PSB</span><b>1.527</b></div>
-          <div class="kv"><span>Sukses · Autoconfig Single SSID</span><b>440</b></div>
+          <div class="ssid-head" data-fv="ssid_ok"><span>Sesuai</span><b>1.967 <small>65,5%</small></b></div>
+          <div class="kv" data-fv="ssid_psb"><span>Sukses · Saat PSB</span><b>1.527</b></div>
+          <div class="kv" data-fv="ssid_autoconfig"><span>Sukses · Autoconfig Single SSID</span><b>440</b></div>
         </div>
         <div class="ssid-box amber-box">
-          <div class="ssid-head"><span>Menggunakan SSID 5G Sendiri</span><b>358 <small>11,9%</small></b></div>
-          <div class="kv"><span>Lewati · Pakai 5G Sendiri</span><b>358</b></div>
+          <div class="ssid-head" data-fv="ssid_5g"><span>Menggunakan SSID 5G Sendiri</span><b>358 <small>11,9%</small></b></div>
+          <div class="kv" data-fv="ssid_5g"><span>Lewati · Pakai 5G Sendiri</span><b>358</b></div>
         </div>
         <div class="ssid-box red-box">
-          <div class="ssid-head"><span>Belum Sesuai</span><b>676 <small>22,5%</small></b></div>
-          <div class="kv"><span>Gagal Single SSID Autoconfig</span><b>489</b></div>
-          <div class="kv"><span>Gagal Single SSID Ulang Autoconfig</span><b>45</b></div>
-          <div class="kv"><span>Gagal Single SSID · Gagal swing dari Axiros</span><b>142</b></div><div class="ssid-foot">dari live check 19/12/2026</div>
+          <div class="ssid-head" data-fv="ssid_belum"><span>Belum Sesuai</span><b>676 <small>22,5%</small></b></div>
+          <div class="kv" data-fv="ssid_final"><span>Gagal Single SSID Autoconfig</span><b>489</b></div>
+          <div class="kv" data-fv="ssid_retry"><span>Gagal Single SSID Ulang Autoconfig</span><b>45</b></div>
+          <div class="kv" data-fv="ssid_axiros"><span>Gagal Single SSID · Gagal swing dari Axiros</span><b>142</b></div><div class="ssid-foot">dari live check 19/12/2026</div>
         </div>
       </div>
     </div>
@@ -321,31 +321,31 @@
       <div class="panel-head"><h3>Sebaran Checkpoint (Umur PS)</h3><span>hari ini − tanggal PS (0–60 hari)</span></div>
       <div class="cp-row">
         
-          <div class="cp-item">
+          <div class="cp-item" data-fv="cp_H+3">
             <div class="cp-bar-wrap"><div class="cp-bar" style="height:27%"></div></div>
             <div class="cp-num">209</div>
             <div class="cp-label">H+3</div>
             <div class="cp-sub">0–3 hr · 7%</div>
           </div>
-          <div class="cp-item">
+          <div class="cp-item" data-fv="cp_H+15">
             <div class="cp-bar-wrap"><div class="cp-bar" style="height:94%"></div></div>
             <div class="cp-num">736</div>
             <div class="cp-label">H+15</div>
             <div class="cp-sub">4–15 hr · 24,5%</div>
           </div>
-          <div class="cp-item">
+          <div class="cp-item" data-fv="cp_H+30">
             <div class="cp-bar-wrap"><div class="cp-bar" style="height:100%"></div></div>
             <div class="cp-num">782</div>
             <div class="cp-label">H+30</div>
             <div class="cp-sub">16–30 hr · 26,1%</div>
           </div>
-          <div class="cp-item">
+          <div class="cp-item" data-fv="cp_H+45">
             <div class="cp-bar-wrap"><div class="cp-bar" style="height:81%"></div></div>
             <div class="cp-num">637</div>
             <div class="cp-label">H+45</div>
             <div class="cp-sub">31–45 hr · 21,2%</div>
           </div>
-          <div class="cp-item">
+          <div class="cp-item" data-fv="cp_H+60">
             <div class="cp-bar-wrap"><div class="cp-bar" style="height:81%"></div></div>
             <div class="cp-num">637</div>
             <div class="cp-label">H+60</div>
@@ -363,8 +363,8 @@
         </tr></thead>
         <tbody>
     <tr>
-      <td class="c"><b>MAB</b></td>
-      <td class="r">522</td>
+      <td class="c" data-fv="sto:MAB"><b>MAB</b></td>
+      <td class="r" data-fv="sto:MAB">522</td>
       <td class="r">501</td>
       <td class="r red-txt">19</td>
       <td class="r amber-txt">267</td>
@@ -372,8 +372,8 @@
       <td class="r"><b>70,5%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>BKO</b></td>
-      <td class="r">502</td>
+      <td class="c" data-fv="sto:BKO"><b>BKO</b></td>
+      <td class="r" data-fv="sto:BKO">502</td>
       <td class="r">317</td>
       <td class="r red-txt">181</td>
       <td class="r amber-txt">356</td>
@@ -381,8 +381,8 @@
       <td class="r"><b>72,5%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>MBN</b></td>
-      <td class="r">374</td>
+      <td class="c" data-fv="sto:MBN"><b>MBN</b></td>
+      <td class="r" data-fv="sto:MBN">374</td>
       <td class="r">352</td>
       <td class="r red-txt">15</td>
       <td class="r amber-txt">213</td>
@@ -390,8 +390,8 @@
       <td class="r"><b>58,3%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>SPN</b></td>
-      <td class="r">313</td>
+      <td class="c" data-fv="sto:SPN"><b>SPN</b></td>
+      <td class="r" data-fv="sto:SPN">313</td>
       <td class="r">305</td>
       <td class="r red-txt">6</td>
       <td class="r amber-txt">163</td>
@@ -399,8 +399,8 @@
       <td class="r"><b>79,9%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>SRJ</b></td>
-      <td class="r">201</td>
+      <td class="c" data-fv="sto:SRJ"><b>SRJ</b></td>
+      <td class="r" data-fv="sto:SRJ">201</td>
       <td class="r">193</td>
       <td class="r red-txt">8</td>
       <td class="r amber-txt">69</td>
@@ -408,8 +408,8 @@
       <td class="r"><b>35,3%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>MND</b></td>
-      <td class="r">187</td>
+      <td class="c" data-fv="sto:MND"><b>MND</b></td>
+      <td class="r" data-fv="sto:MND">187</td>
       <td class="r">180</td>
       <td class="r red-txt">6</td>
       <td class="r amber-txt">106</td>
@@ -417,8 +417,8 @@
       <td class="r"><b>39%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>TTJ</b></td>
-      <td class="r">178</td>
+      <td class="c" data-fv="sto:TTJ"><b>TTJ</b></td>
+      <td class="r" data-fv="sto:TTJ">178</td>
       <td class="r">175</td>
       <td class="r red-txt">1</td>
       <td class="r amber-txt">84</td>
@@ -426,8 +426,8 @@
       <td class="r"><b>80,3%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>PKB</b></td>
-      <td class="r">167</td>
+      <td class="c" data-fv="sto:PKB"><b>PKB</b></td>
+      <td class="r" data-fv="sto:PKB">167</td>
       <td class="r">160</td>
       <td class="r red-txt">6</td>
       <td class="r amber-txt">99</td>
@@ -435,8 +435,8 @@
       <td class="r"><b>70,7%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>RBB</b></td>
-      <td class="r">112</td>
+      <td class="c" data-fv="sto:RBB"><b>RBB</b></td>
+      <td class="r" data-fv="sto:RBB">112</td>
       <td class="r">106</td>
       <td class="r red-txt">6</td>
       <td class="r amber-txt">63</td>
@@ -444,8 +444,8 @@
       <td class="r"><b>58,9%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>JMB</b></td>
-      <td class="r">98</td>
+      <td class="c" data-fv="sto:JMB"><b>JMB</b></td>
+      <td class="r" data-fv="sto:JMB">98</td>
       <td class="r">88</td>
       <td class="r red-txt">8</td>
       <td class="r amber-txt">35</td>
@@ -453,8 +453,8 @@
       <td class="r"><b>67,3%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>KTL</b></td>
-      <td class="r">93</td>
+      <td class="c" data-fv="sto:KTL"><b>KTL</b></td>
+      <td class="r" data-fv="sto:KTL">93</td>
       <td class="r">89</td>
       <td class="r red-txt">1</td>
       <td class="r amber-txt">45</td>
@@ -462,8 +462,8 @@
       <td class="r"><b>76,3%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>PAP</b></td>
-      <td class="r">79</td>
+      <td class="c" data-fv="sto:PAP"><b>PAP</b></td>
+      <td class="r" data-fv="sto:PAP">79</td>
       <td class="r">74</td>
       <td class="r red-txt">3</td>
       <td class="r amber-txt">20</td>
@@ -471,8 +471,8 @@
       <td class="r"><b>75,9%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>KOA</b></td>
-      <td class="r">75</td>
+      <td class="c" data-fv="sto:KOA"><b>KOA</b></td>
+      <td class="r" data-fv="sto:KOA">75</td>
       <td class="r">71</td>
       <td class="r red-txt">2</td>
       <td class="r amber-txt">40</td>
@@ -480,8 +480,8 @@
       <td class="r"><b>64%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>MRO</b></td>
-      <td class="r">46</td>
+      <td class="c" data-fv="sto:MRO"><b>MRO</b></td>
+      <td class="r" data-fv="sto:MRO">46</td>
       <td class="r">42</td>
       <td class="r red-txt">3</td>
       <td class="r amber-txt">17</td>
@@ -489,8 +489,8 @@
       <td class="r"><b>80,4%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>MUR</b></td>
-      <td class="r">42</td>
+      <td class="c" data-fv="sto:MUR"><b>MUR</b></td>
+      <td class="r" data-fv="sto:MUR">42</td>
       <td class="r">38</td>
       <td class="r red-txt">3</td>
       <td class="r amber-txt">13</td>
@@ -498,8 +498,8 @@
       <td class="r"><b>19%</b></td>
     </tr>
     <tr>
-      <td class="c"><b>JMI</b></td>
-      <td class="r">12</td>
+      <td class="c" data-fv="sto:JMI"><b>JMI</b></td>
+      <td class="r" data-fv="sto:JMI">12</td>
       <td class="r">12</td>
       <td class="r ">0</td>
       <td class="r amber-txt">4</td>
@@ -510,8 +510,55 @@
     </div>
 
   <footer>
-    <div>Detail per no inet (RX, SN, status ONT, Single SSID, riwayat tindak lanjut) tersedia di sheet <b>Report CoC-5</b>.</div>
+    <div>Hanya ringkasan agregat; tidak memuat data pelanggan atau nomor inet secara langsung, kebutuhan data dapat diakses pada google sheet</div>
     <div style="text-align:right;white-space:nowrap"><b>20/12/2026 22:26 WIB</b></div>
   </footer>
 </div>
+<style id="h60-fv-style">
+.h60-fv { cursor: pointer; border-radius: 6px; transition: background-color .15s ease, box-shadow .15s ease; }
+.h60-fv:hover { background-color: rgba(11,34,101,.07); box-shadow: inset 0 0 0 1.5px rgba(11,34,101,.16); }
+.h60-fv:focus-visible { outline: 2px solid #0B2265; outline-offset: 2px; }
+.kpi.h60-fv:hover { box-shadow: 0 5px 16px rgba(11,34,101,.22); }
+.h60-fv b, .h60-fv .kpi-num, .h60-fv .cp-num { text-decoration: underline; text-decoration-style: dotted; text-decoration-color: rgba(11,34,101,.38); text-underline-offset: 3px; }
+.h60-fv:hover b, .h60-fv:hover .kpi-num, .h60-fv:hover .cp-num { text-decoration-color: #0B2265; }
+td.h60-fv { white-space: nowrap; }
+</style>
+<script id="h60-fv-script">
+(function () {
+  var FV = {"s":"1Lp6rHWeWHatLvV7M653OTt4_cYvL_C-gvPmqB3vwb-s","g":"1478351125","d":"2026-12-20","v":{"total":{"f":"133640801","t":"CoC5 - Semua Data (Total No Inet)"},"online":{"f":"1574408620","t":"CoC5 - Online"},"flagged":{"f":"253699332","t":"CoC5 - Perlu Ditindaklanjuti"},"ohi_ok":{"f":"1463850325","t":"CoC5 - OHI - Sesuai"},"ohi_out":{"f":"274252623","t":"CoC5 - OHI - Di Luar Rentang"},"ohi_kuat":{"f":"1374519258","t":"CoC5 - OHI - Terlalu Kuat (> -18)"},"ohi_lemah":{"f":"1636689714","t":"CoC5 - OHI - Lemah (\u003c -23)"},"ohi_invalid":{"f":"319749383","t":"CoC5 - OHI - ONT Not Online"},"usage_ok":{"f":"419999771","t":"CoC5 - Service Usage - Digunakan"},"usage_low":{"f":"994745860","t":"CoC5 - Service Usage - Tidak Digunakan"},"usage_low_ont":{"f":"471476962","t":"CoC5 - Service Usage - Tidak Digunakan (ONT Not Online)"},"usage_low_stop":{"f":"1785865508","t":"CoC5 - Service Usage - Tidak Digunakan (Online / Stop)"},"usage_low_online":{"f":"542569917","t":"CoC5 - Service Usage - Tidak Digunakan (Online, Usage \u003c 1 MB)"},"ssid_ok":{"f":"1627087848","t":"CoC5 - Single SSID - Sesuai"},"ssid_psb":{"f":"2053707997","t":"CoC5 - Single SSID - Sukses Saat PSB"},"ssid_autoconfig":{"f":"1784429485","t":"CoC5 - Single SSID - Sukses Autoconfig"},"ssid_5g":{"f":"105388131","t":"CoC5 - Single SSID - Menggunakan SSID 5G Sendiri"},"ssid_belum":{"f":"1432172971","t":"CoC5 - Single SSID - Belum Sesuai"},"ssid_final":{"f":"61148455","t":"CoC5 - Single SSID - Gagal Single SSID Autoconfig"},"ssid_retry":{"f":"1254822337","t":"CoC5 - Single SSID - Gagal Single SSID Ulang Autoconfig"},"ssid_axiros":{"f":"792206334","t":"CoC5 - Single SSID - Gagal swing dari Axiros"},"cp_H+3":{"f":"1019459019","t":"CoC5 - Checkpoint H+3"},"cp_H+15":{"f":"1263957993","t":"CoC5 - Checkpoint H+15"},"cp_H+30":{"f":"1446688439","t":"CoC5 - Checkpoint H+30"},"cp_H+45":{"f":"236589876","t":"CoC5 - Checkpoint H+45"},"cp_H+60":{"f":"1479524520","t":"CoC5 - Checkpoint H+60"},"sto:BKO":{"f":"736401561","t":"CoC5 - STO - BKO"},"sto:JMB":{"f":"2032921242","t":"CoC5 - STO - JMB"},"sto:JMI":{"f":"1072873225","t":"CoC5 - STO - JMI"},"sto:KOA":{"f":"812833541","t":"CoC5 - STO - KOA"},"sto:KTL":{"f":"431568542","t":"CoC5 - STO - KTL"},"sto:MAB":{"f":"1444818360","t":"CoC5 - STO - MAB"},"sto:MBN":{"f":"161874558","t":"CoC5 - STO - MBN"},"sto:MND":{"f":"1474167225","t":"CoC5 - STO - MND"},"sto:MRO":{"f":"235840078","t":"CoC5 - STO - MRO"},"sto:MUR":{"f":"815144007","t":"CoC5 - STO - MUR"},"sto:PAP":{"f":"2110069309","t":"CoC5 - STO - PAP"},"sto:PKB":{"f":"543700003","t":"CoC5 - STO - PKB"},"sto:RBB":{"f":"1978790086","t":"CoC5 - STO - RBB"},"sto:SPN":{"f":"1745632753","t":"CoC5 - STO - SPN"},"sto:SRJ":{"f":"1493157908","t":"CoC5 - STO - SRJ"},"sto:TTJ":{"f":"934371348","t":"CoC5 - STO - TTJ"}}};
+  var els = document.querySelectorAll('[data-fv]');
+  for (var i = 0; i < els.length; i++) {
+    var el = els[i];
+    var v = FV.v[el.getAttribute('data-fv')];
+    if (!v || !v.f) continue;
+    var u = 'https://docs.google.com/spreadsheets/d/' + encodeURIComponent(FV.s) + '/edit?usp=sharing&gid=' + encodeURIComponent(FV.g) + '&fvid=' + encodeURIComponent(v.f);
+    el.setAttribute('data-fv-url', u);
+    el.setAttribute('role', 'link');
+    el.setAttribute('tabindex', '0');
+    el.setAttribute('title', 'Buka di Google Sheet: ' + v.t);
+    el.className = (el.className ? el.className + ' ' : '') + 'h60-fv';
+  }
+  function openEl(el) {
+    var u = el && el.getAttribute('data-fv-url');
+    if (!u) return;
+    var a = document.createElement('a');
+    a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.style.display = 'none';
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { if (a.parentNode) a.parentNode.removeChild(a); }, 500);
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('[data-fv-url]') : null;
+    if (!el) return;
+    e.preventDefault();
+    openEl(el);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    var el = e.target && e.target.closest ? e.target.closest('[data-fv-url]') : null;
+    if (!el) return;
+    e.preventDefault();
+    openEl(el);
+  });
+})();
+</script>
 </body></html>
