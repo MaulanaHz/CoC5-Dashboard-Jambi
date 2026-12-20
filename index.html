@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CoC5-Dashboard-Jambi — CoC-5 H+60 — 2026-12-19</title>
+<title>CoC5-Dashboard-Jambi — CoC-5 H+60 — 2026-12-20</title>
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; background: #EEF1F6; color: #162033; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
@@ -52,8 +52,8 @@
     </div>
     <div class="controls">
       <span class="pill"><span class="dot"></span> Dashboard Publik · Ringkasan</span>
-      <select id="dateSel" aria-label="Pilih tanggal report"><option value="2026-12-19" selected>19/12/2026 · terbaru</option><option value="2026-12-18">18/12/2026</option><option value="2026-12-17">17/12/2026</option></select>
-      <a class="btn" id="pngLink" href="reports/2026-12-19.png" target="_blank" rel="noopener">Buka PNG</a>
+      <select id="dateSel" aria-label="Pilih tanggal report"><option value="2026-12-20" selected>20/12/2026 · terbaru</option><option value="2026-12-19">19/12/2026</option><option value="2026-12-18">18/12/2026</option><option value="2026-12-17">17/12/2026</option></select>
+      <a class="btn" id="pngLink" href="reports/2026-12-20.png" target="_blank" rel="noopener">Buka PNG</a>
       <button class="btn" id="refreshBtn" type="button">Muat ulang</button>
     </div>
   </div>
@@ -61,8 +61,8 @@
 <main>
   <div class="meta">
     <div>
-      <div class="date" id="dateTitle">Sabtu, 19 Desember 2026</div>
-      <div class="sub" id="dateSub">PS 60 hari · Data terbaru: 2026-12-19 · Update halaman: 2026-12-20 21:43 WIB</div>
+      <div class="date" id="dateTitle">Minggu, 20 Desember 2026</div>
+      <div class="sub" id="dateSub">PS 60 hari · Data terbaru: 2026-12-20 · Update halaman: 2026-12-20 22:27 WIB</div>
     </div>
     <div class="source-note">
       Sumber: Data KPRO (AG=COMPWORK) · DBACCESS · ACS · <b>Gladius</b><br>
@@ -71,8 +71,8 @@
   </div>
   <div class="viewport">
     <div class="frame-wrap" id="frameWrap">
-      <div class="loading" id="loading">Memuat dashboard 19/12/2026…</div>
-      <iframe id="reportFrame" title="Dashboard CoC-5 H+60 2026-12-19" src="reports/2026-12-19.html"></iframe>
+      <div class="loading" id="loading">Memuat dashboard 20/12/2026…</div>
+      <iframe id="reportFrame" title="Dashboard CoC-5 H+60 2026-12-20" src="reports/2026-12-20.html"></iframe>
     </div>
   </div>
 </main>
@@ -84,10 +84,10 @@
 </footer>
 <script>
 (function () {
-  var dates = ["2026-12-19","2026-12-18","2026-12-17"];
-  var dateLong = {"2026-12-19":"Sabtu, 19 Desember 2026","2026-12-18":"Jumat, 18 Desember 2026","2026-12-17":"Kamis, 17 Desember 2026"};
-  var latest = "2026-12-19";
-  var updatedAt = "2026-12-20 21:43";
+  var dates = ["2026-12-20","2026-12-19","2026-12-18","2026-12-17"];
+  var dateLong = {"2026-12-20":"Minggu, 20 Desember 2026","2026-12-19":"Sabtu, 19 Desember 2026","2026-12-18":"Jumat, 18 Desember 2026","2026-12-17":"Kamis, 17 Desember 2026"};
+  var latest = "2026-12-20";
+  var updatedAt = "2026-12-20 22:27";
   var frame = document.getElementById('reportFrame');
   var wrap = document.getElementById('frameWrap');
   var loading = document.getElementById('loading');

@@ -1,8 +1,13 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-20 21:43",
-  "generated_at": "2026-12-20 21:43 WIB",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20 22:27",
+  "generated_at": "2026-12-20 22:27 WIB",
   "reports": [
+    {
+      "date": "2026-12-20",
+      "html": "reports/2026-12-20.html",
+      "png": "reports/2026-12-20.png"
+    },
     {
       "date": "2026-12-19",
       "html": "reports/2026-12-19.html",
