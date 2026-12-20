@@ -12,4 +12,4 @@ Diperbarui otomatis oleh job server `h60-report` setelah report harian selesai.
 - `latest.json` — metadata report terbaru
 - `reports/` — arsip HTML + PNG ringkasan per tanggal
 
-Terakhir dibangun: 2026-12-21 01:16 WIB · report terbaru: 2026-12-20
+Terakhir dibangun: 2026-12-21 01:29 WIB · report terbaru: 2026-12-20
