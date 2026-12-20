@@ -228,7 +228,7 @@
         <div class="lg sub" data-fv="ohi_kuat"><span>· Terlalu Kuat (&gt; −18)</span><b>1.083</b></div>
         <div class="lg sub" data-fv="ohi_lemah"><span>· Lemah (&lt; −23)</span><b>243</b></div>
         <div class="lg" data-fv="ohi_invalid"><i style="background:#D64545"></i><span>ONT Not Online</span><b>268 <small>8,9%</small></b></div>
-        <div class="lg sub" data-fv="ohi_invalid"><span>· Dying Gasp / Stop</span><b>243</b></div><div class="lg sub" data-fv="ohi_invalid"><span>· LOS / Stop</span><b>19</b></div><div class="lg sub" data-fv="ohi_invalid"><span>· Offline / Stop</span><b>4</b></div><div class="lg sub" data-fv="ohi_invalid"><span>· Unknown</span><b>1</b></div><div class="lg sub" data-fv="ohi_invalid"><span>· - / Stop</span><b>1</b></div>
+        <div class="lg sub" data-fv="ohi_st:DYING_GASP"><span>· Dying Gasp / Stop</span><b>243</b></div><div class="lg sub" data-fv="ohi_st:LOS"><span>· LOS / Stop</span><b>19</b></div><div class="lg sub" data-fv="ohi_st:OFFLINE"><span>· Offline / Stop</span><b>4</b></div><div class="lg sub" data-fv="ohi_st:UNKNOWN"><span>· Unknown</span><b>1</b></div><div class="lg sub" data-fv="ohi_st:NONE"><span>· - / Stop</span><b>1</b></div>
       </div>
     </div>
     
@@ -245,7 +245,7 @@
       <div class="note-box">
         <div class="note-title" data-fv="usage_low">Rincian Tidak Digunakan <b>45</b></div>
         <div class="mini-row strong" data-fv="usage_low_ont"><span>ONT Not Online</span><b>14</b></div>
-        <div class="mini-row sub" data-fv="usage_low_ont"><span>· Dying Gasp / Stop</span><b>11</b></div><div class="mini-row sub" data-fv="usage_low_ont"><span>· LOS / Stop</span><b>3</b></div>
+        <div class="mini-row sub" data-fv="usage_low_st:DYING_GASP"><span>· Dying Gasp / Stop</span><b>11</b></div><div class="mini-row sub" data-fv="usage_low_st:LOS"><span>· LOS / Stop</span><b>3</b></div>
         <div class="mini-row" data-fv="usage_low_stop"><span>Online / Stop</span><b>2</b></div>
         <div class="mini-row" data-fv="usage_low_online"><span>Online + Total Usage &lt; 1 MB</span><b>29</b></div>
         
@@ -282,29 +282,29 @@
     <div class="panel progress-panel">
       <div class="panel-head"><h3>Progres Tindak Lanjut</h3><span>19/12/2026 → 20/12/2026 · berdasarkan pengukuran terakhir</span></div>
       <div class="prog-grid">
-        <div class="prog-box blue">
+        <div class="prog-box blue" data-fv="prog:open_awal">
           <div class="prog-label">Open Awal · Report 19/12/2026</div>
           <div class="prog-num">991</div>
           <div class="prog-sub">flagged di pengukuran sebelumnya</div>
         </div>
-        <div class="prog-box amber">
+        <div class="prog-box amber" data-fv="prog:baru">
           <div class="prog-label">Masuk Baru</div>
           <div class="prog-num">50</div>
-          <div class="prog-sub">Usage 9 · SSID 38 · OHI 4</div>
-          <div class="prog-sub">Reopen: 16</div>
+          <div class="prog-sub"><span data-fv="prog:baru_usage">Usage 9</span> · <span data-fv="prog:baru_ssid">SSID 38</span> · <span data-fv="prog:baru_ohi">OHI 4</span></div>
+          <div class="prog-sub"><span data-fv="prog:reopen">Reopen: 16</span></div>
         </div>
-        <div class="prog-box green">
+        <div class="prog-box green" data-fv="prog:selesai">
           <div class="prog-label">Selesai</div>
           <div class="prog-num">32</div>
-          <div class="prog-sub">Usage 5 · OHI 26 · SSID 1</div>
+          <div class="prog-sub"><span data-fv="prog:selesai_usage">Usage 5</span> · <span data-fv="prog:selesai_ohi">OHI 26</span> · <span data-fv="prog:selesai_ssid">SSID 1</span></div>
           <div class="prog-sub">3,2% dari open awal</div>
         </div>
-        <div class="prog-box gray">
+        <div class="prog-box gray" data-fv="prog:carry">
           <div class="prog-label">Carry-over · Umur &gt;60 Hari</div>
           <div class="prog-num">128</div>
           <div class="prog-sub">di luar range 60 hari · tetap dihitung di Open Akhir</div>
         </div>
-        <div class="prog-box navy">
+        <div class="prog-box navy" data-fv="prog:open_akhir">
           <div class="prog-label">Open Akhir</div>
           <div class="prog-num">1.025</div>
         </div>
@@ -365,146 +365,146 @@
     <tr>
       <td class="c" data-fv="sto:MAB"><b>MAB</b></td>
       <td class="r" data-fv="sto:MAB">522</td>
-      <td class="r">501</td>
-      <td class="r red-txt">19</td>
-      <td class="r amber-txt">267</td>
-      <td class="r red-txt">154</td>
-      <td class="r"><b>70,5%</b></td>
+      <td class="r" data-fv="sto:MAB:online">501</td>
+      <td class="r red-txt" data-fv="sto:MAB:ont_not_online">19</td>
+      <td class="r amber-txt" data-fv="sto:MAB:ohi_bad">267</td>
+      <td class="r red-txt" data-fv="sto:MAB:ssid_bad">154</td>
+      <td class="r" data-fv="sto:MAB:ssid_ok"><b>70,5%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:BKO"><b>BKO</b></td>
       <td class="r" data-fv="sto:BKO">502</td>
-      <td class="r">317</td>
-      <td class="r red-txt">181</td>
-      <td class="r amber-txt">356</td>
-      <td class="r red-txt">138</td>
-      <td class="r"><b>72,5%</b></td>
+      <td class="r" data-fv="sto:BKO:online">317</td>
+      <td class="r red-txt" data-fv="sto:BKO:ont_not_online">181</td>
+      <td class="r amber-txt" data-fv="sto:BKO:ohi_bad">356</td>
+      <td class="r red-txt" data-fv="sto:BKO:ssid_bad">138</td>
+      <td class="r" data-fv="sto:BKO:ssid_ok"><b>72,5%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:MBN"><b>MBN</b></td>
       <td class="r" data-fv="sto:MBN">374</td>
-      <td class="r">352</td>
-      <td class="r red-txt">15</td>
-      <td class="r amber-txt">213</td>
-      <td class="r red-txt">156</td>
-      <td class="r"><b>58,3%</b></td>
+      <td class="r" data-fv="sto:MBN:online">352</td>
+      <td class="r red-txt" data-fv="sto:MBN:ont_not_online">15</td>
+      <td class="r amber-txt" data-fv="sto:MBN:ohi_bad">213</td>
+      <td class="r red-txt" data-fv="sto:MBN:ssid_bad">156</td>
+      <td class="r" data-fv="sto:MBN:ssid_ok"><b>58,3%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:SPN"><b>SPN</b></td>
       <td class="r" data-fv="sto:SPN">313</td>
-      <td class="r">305</td>
-      <td class="r red-txt">6</td>
-      <td class="r amber-txt">163</td>
-      <td class="r red-txt">63</td>
-      <td class="r"><b>79,9%</b></td>
+      <td class="r" data-fv="sto:SPN:online">305</td>
+      <td class="r red-txt" data-fv="sto:SPN:ont_not_online">6</td>
+      <td class="r amber-txt" data-fv="sto:SPN:ohi_bad">163</td>
+      <td class="r red-txt" data-fv="sto:SPN:ssid_bad">63</td>
+      <td class="r" data-fv="sto:SPN:ssid_ok"><b>79,9%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:SRJ"><b>SRJ</b></td>
       <td class="r" data-fv="sto:SRJ">201</td>
-      <td class="r">193</td>
-      <td class="r red-txt">8</td>
-      <td class="r amber-txt">69</td>
-      <td class="r red-txt">130</td>
-      <td class="r"><b>35,3%</b></td>
+      <td class="r" data-fv="sto:SRJ:online">193</td>
+      <td class="r red-txt" data-fv="sto:SRJ:ont_not_online">8</td>
+      <td class="r amber-txt" data-fv="sto:SRJ:ohi_bad">69</td>
+      <td class="r red-txt" data-fv="sto:SRJ:ssid_bad">130</td>
+      <td class="r" data-fv="sto:SRJ:ssid_ok"><b>35,3%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:MND"><b>MND</b></td>
       <td class="r" data-fv="sto:MND">187</td>
-      <td class="r">180</td>
-      <td class="r red-txt">6</td>
-      <td class="r amber-txt">106</td>
-      <td class="r red-txt">114</td>
-      <td class="r"><b>39%</b></td>
+      <td class="r" data-fv="sto:MND:online">180</td>
+      <td class="r red-txt" data-fv="sto:MND:ont_not_online">6</td>
+      <td class="r amber-txt" data-fv="sto:MND:ohi_bad">106</td>
+      <td class="r red-txt" data-fv="sto:MND:ssid_bad">114</td>
+      <td class="r" data-fv="sto:MND:ssid_ok"><b>39%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:TTJ"><b>TTJ</b></td>
       <td class="r" data-fv="sto:TTJ">178</td>
-      <td class="r">175</td>
-      <td class="r red-txt">1</td>
-      <td class="r amber-txt">84</td>
-      <td class="r red-txt">35</td>
-      <td class="r"><b>80,3%</b></td>
+      <td class="r" data-fv="sto:TTJ:online">175</td>
+      <td class="r red-txt" data-fv="sto:TTJ:ont_not_online">1</td>
+      <td class="r amber-txt" data-fv="sto:TTJ:ohi_bad">84</td>
+      <td class="r red-txt" data-fv="sto:TTJ:ssid_bad">35</td>
+      <td class="r" data-fv="sto:TTJ:ssid_ok"><b>80,3%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:PKB"><b>PKB</b></td>
       <td class="r" data-fv="sto:PKB">167</td>
-      <td class="r">160</td>
-      <td class="r red-txt">6</td>
-      <td class="r amber-txt">99</td>
-      <td class="r red-txt">49</td>
-      <td class="r"><b>70,7%</b></td>
+      <td class="r" data-fv="sto:PKB:online">160</td>
+      <td class="r red-txt" data-fv="sto:PKB:ont_not_online">6</td>
+      <td class="r amber-txt" data-fv="sto:PKB:ohi_bad">99</td>
+      <td class="r red-txt" data-fv="sto:PKB:ssid_bad">49</td>
+      <td class="r" data-fv="sto:PKB:ssid_ok"><b>70,7%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:RBB"><b>RBB</b></td>
       <td class="r" data-fv="sto:RBB">112</td>
-      <td class="r">106</td>
-      <td class="r red-txt">6</td>
-      <td class="r amber-txt">63</td>
-      <td class="r red-txt">46</td>
-      <td class="r"><b>58,9%</b></td>
+      <td class="r" data-fv="sto:RBB:online">106</td>
+      <td class="r red-txt" data-fv="sto:RBB:ont_not_online">6</td>
+      <td class="r amber-txt" data-fv="sto:RBB:ohi_bad">63</td>
+      <td class="r red-txt" data-fv="sto:RBB:ssid_bad">46</td>
+      <td class="r" data-fv="sto:RBB:ssid_ok"><b>58,9%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:JMB"><b>JMB</b></td>
       <td class="r" data-fv="sto:JMB">98</td>
-      <td class="r">88</td>
-      <td class="r red-txt">8</td>
-      <td class="r amber-txt">35</td>
-      <td class="r red-txt">32</td>
-      <td class="r"><b>67,3%</b></td>
+      <td class="r" data-fv="sto:JMB:online">88</td>
+      <td class="r red-txt" data-fv="sto:JMB:ont_not_online">8</td>
+      <td class="r amber-txt" data-fv="sto:JMB:ohi_bad">35</td>
+      <td class="r red-txt" data-fv="sto:JMB:ssid_bad">32</td>
+      <td class="r" data-fv="sto:JMB:ssid_ok"><b>67,3%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:KTL"><b>KTL</b></td>
       <td class="r" data-fv="sto:KTL">93</td>
-      <td class="r">89</td>
-      <td class="r red-txt">1</td>
-      <td class="r amber-txt">45</td>
-      <td class="r red-txt">22</td>
-      <td class="r"><b>76,3%</b></td>
+      <td class="r" data-fv="sto:KTL:online">89</td>
+      <td class="r red-txt" data-fv="sto:KTL:ont_not_online">1</td>
+      <td class="r amber-txt" data-fv="sto:KTL:ohi_bad">45</td>
+      <td class="r red-txt" data-fv="sto:KTL:ssid_bad">22</td>
+      <td class="r" data-fv="sto:KTL:ssid_ok"><b>76,3%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:PAP"><b>PAP</b></td>
       <td class="r" data-fv="sto:PAP">79</td>
-      <td class="r">74</td>
-      <td class="r red-txt">3</td>
-      <td class="r amber-txt">20</td>
-      <td class="r red-txt">19</td>
-      <td class="r"><b>75,9%</b></td>
+      <td class="r" data-fv="sto:PAP:online">74</td>
+      <td class="r red-txt" data-fv="sto:PAP:ont_not_online">3</td>
+      <td class="r amber-txt" data-fv="sto:PAP:ohi_bad">20</td>
+      <td class="r red-txt" data-fv="sto:PAP:ssid_bad">19</td>
+      <td class="r" data-fv="sto:PAP:ssid_ok"><b>75,9%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:KOA"><b>KOA</b></td>
       <td class="r" data-fv="sto:KOA">75</td>
-      <td class="r">71</td>
-      <td class="r red-txt">2</td>
-      <td class="r amber-txt">40</td>
-      <td class="r red-txt">27</td>
-      <td class="r"><b>64%</b></td>
+      <td class="r" data-fv="sto:KOA:online">71</td>
+      <td class="r red-txt" data-fv="sto:KOA:ont_not_online">2</td>
+      <td class="r amber-txt" data-fv="sto:KOA:ohi_bad">40</td>
+      <td class="r red-txt" data-fv="sto:KOA:ssid_bad">27</td>
+      <td class="r" data-fv="sto:KOA:ssid_ok"><b>64%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:MRO"><b>MRO</b></td>
       <td class="r" data-fv="sto:MRO">46</td>
-      <td class="r">42</td>
-      <td class="r red-txt">3</td>
-      <td class="r amber-txt">17</td>
-      <td class="r red-txt">9</td>
-      <td class="r"><b>80,4%</b></td>
+      <td class="r" data-fv="sto:MRO:online">42</td>
+      <td class="r red-txt" data-fv="sto:MRO:ont_not_online">3</td>
+      <td class="r amber-txt" data-fv="sto:MRO:ohi_bad">17</td>
+      <td class="r red-txt" data-fv="sto:MRO:ssid_bad">9</td>
+      <td class="r" data-fv="sto:MRO:ssid_ok"><b>80,4%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:MUR"><b>MUR</b></td>
       <td class="r" data-fv="sto:MUR">42</td>
-      <td class="r">38</td>
-      <td class="r red-txt">3</td>
-      <td class="r amber-txt">13</td>
-      <td class="r red-txt">34</td>
-      <td class="r"><b>19%</b></td>
+      <td class="r" data-fv="sto:MUR:online">38</td>
+      <td class="r red-txt" data-fv="sto:MUR:ont_not_online">3</td>
+      <td class="r amber-txt" data-fv="sto:MUR:ohi_bad">13</td>
+      <td class="r red-txt" data-fv="sto:MUR:ssid_bad">34</td>
+      <td class="r" data-fv="sto:MUR:ssid_ok"><b>19%</b></td>
     </tr>
     <tr>
       <td class="c" data-fv="sto:JMI"><b>JMI</b></td>
       <td class="r" data-fv="sto:JMI">12</td>
-      <td class="r">12</td>
-      <td class="r ">0</td>
-      <td class="r amber-txt">4</td>
-      <td class="r red-txt">6</td>
-      <td class="r"><b>50%</b></td>
+      <td class="r" data-fv="sto:JMI:online">12</td>
+      <td class="r " data-fv="sto:JMI:ont_not_online">0</td>
+      <td class="r amber-txt" data-fv="sto:JMI:ohi_bad">4</td>
+      <td class="r red-txt" data-fv="sto:JMI:ssid_bad">6</td>
+      <td class="r" data-fv="sto:JMI:ssid_ok"><b>50%</b></td>
     </tr></tbody>
       </table>
     </div>
@@ -519,19 +519,21 @@
 .h60-fv:hover { background-color: rgba(11,34,101,.07); box-shadow: inset 0 0 0 1.5px rgba(11,34,101,.16); }
 .h60-fv:focus-visible { outline: 2px solid #0B2265; outline-offset: 2px; }
 .kpi.h60-fv:hover { box-shadow: 0 5px 16px rgba(11,34,101,.22); }
-.h60-fv b, .h60-fv .kpi-num, .h60-fv .cp-num { text-decoration: underline; text-decoration-style: dotted; text-decoration-color: rgba(11,34,101,.38); text-underline-offset: 3px; }
-.h60-fv:hover b, .h60-fv:hover .kpi-num, .h60-fv:hover .cp-num { text-decoration-color: #0B2265; }
+.h60-fv b, .h60-fv .kpi-num, .h60-fv .cp-num, .h60-fv .prog-num { text-decoration: underline; text-decoration-style: dotted; text-decoration-color: rgba(11,34,101,.38); text-underline-offset: 3px; }
+.h60-fv:hover b, .h60-fv:hover .kpi-num, .h60-fv:hover .cp-num, .h60-fv:hover .prog-num { text-decoration-color: #0B2265; }
+span.h60-fv { padding: 1px 3px; margin: -1px -3px; border-radius: 4px; }
+span.h60-fv:hover { background-color: rgba(11,34,101,.09); box-shadow: none; }
 td.h60-fv { white-space: nowrap; }
 </style>
 <script id="h60-fv-script">
 (function () {
-  var FV = {"s":"1Lp6rHWeWHatLvV7M653OTt4_cYvL_C-gvPmqB3vwb-s","g":"1478351125","d":"2026-12-20","v":{"total":{"f":"133640801","t":"CoC5 - Semua Data (Total No Inet)"},"online":{"f":"1574408620","t":"CoC5 - Online"},"flagged":{"f":"253699332","t":"CoC5 - Perlu Ditindaklanjuti"},"ohi_ok":{"f":"1463850325","t":"CoC5 - OHI - Sesuai"},"ohi_out":{"f":"274252623","t":"CoC5 - OHI - Di Luar Rentang"},"ohi_kuat":{"f":"1374519258","t":"CoC5 - OHI - Terlalu Kuat (> -18)"},"ohi_lemah":{"f":"1636689714","t":"CoC5 - OHI - Lemah (\u003c -23)"},"ohi_invalid":{"f":"319749383","t":"CoC5 - OHI - ONT Not Online"},"usage_ok":{"f":"419999771","t":"CoC5 - Service Usage - Digunakan"},"usage_low":{"f":"994745860","t":"CoC5 - Service Usage - Tidak Digunakan"},"usage_low_ont":{"f":"471476962","t":"CoC5 - Service Usage - Tidak Digunakan (ONT Not Online)"},"usage_low_stop":{"f":"1785865508","t":"CoC5 - Service Usage - Tidak Digunakan (Online / Stop)"},"usage_low_online":{"f":"542569917","t":"CoC5 - Service Usage - Tidak Digunakan (Online, Usage \u003c 1 MB)"},"ssid_ok":{"f":"1627087848","t":"CoC5 - Single SSID - Sesuai"},"ssid_psb":{"f":"2053707997","t":"CoC5 - Single SSID - Sukses Saat PSB"},"ssid_autoconfig":{"f":"1784429485","t":"CoC5 - Single SSID - Sukses Autoconfig"},"ssid_5g":{"f":"105388131","t":"CoC5 - Single SSID - Menggunakan SSID 5G Sendiri"},"ssid_belum":{"f":"1432172971","t":"CoC5 - Single SSID - Belum Sesuai"},"ssid_final":{"f":"61148455","t":"CoC5 - Single SSID - Gagal Single SSID Autoconfig"},"ssid_retry":{"f":"1254822337","t":"CoC5 - Single SSID - Gagal Single SSID Ulang Autoconfig"},"ssid_axiros":{"f":"792206334","t":"CoC5 - Single SSID - Gagal swing dari Axiros"},"cp_H+3":{"f":"1019459019","t":"CoC5 - Checkpoint H+3"},"cp_H+15":{"f":"1263957993","t":"CoC5 - Checkpoint H+15"},"cp_H+30":{"f":"1446688439","t":"CoC5 - Checkpoint H+30"},"cp_H+45":{"f":"236589876","t":"CoC5 - Checkpoint H+45"},"cp_H+60":{"f":"1479524520","t":"CoC5 - Checkpoint H+60"},"sto:BKO":{"f":"736401561","t":"CoC5 - STO - BKO"},"sto:JMB":{"f":"2032921242","t":"CoC5 - STO - JMB"},"sto:JMI":{"f":"1072873225","t":"CoC5 - STO - JMI"},"sto:KOA":{"f":"812833541","t":"CoC5 - STO - KOA"},"sto:KTL":{"f":"431568542","t":"CoC5 - STO - KTL"},"sto:MAB":{"f":"1444818360","t":"CoC5 - STO - MAB"},"sto:MBN":{"f":"161874558","t":"CoC5 - STO - MBN"},"sto:MND":{"f":"1474167225","t":"CoC5 - STO - MND"},"sto:MRO":{"f":"235840078","t":"CoC5 - STO - MRO"},"sto:MUR":{"f":"815144007","t":"CoC5 - STO - MUR"},"sto:PAP":{"f":"2110069309","t":"CoC5 - STO - PAP"},"sto:PKB":{"f":"543700003","t":"CoC5 - STO - PKB"},"sto:RBB":{"f":"1978790086","t":"CoC5 - STO - RBB"},"sto:SPN":{"f":"1745632753","t":"CoC5 - STO - SPN"},"sto:SRJ":{"f":"1493157908","t":"CoC5 - STO - SRJ"},"sto:TTJ":{"f":"934371348","t":"CoC5 - STO - TTJ"}}};
+  var FV = {"s":"1Lp6rHWeWHatLvV7M653OTt4_cYvL_C-gvPmqB3vwb-s","g":"944151013","d":"2026-12-20","v":{"total":{"f":"1462843475","t":"CoC5 - Semua Data (Total No Inet)","g":"944151013"},"online":{"f":"68247167","t":"CoC5 - Online","g":"944151013"},"flagged":{"f":"188959064","t":"CoC5 - Perlu Ditindaklanjuti","g":"944151013"},"ohi_ok":{"f":"1410774212","t":"CoC5 - OHI - Sesuai","g":"944151013"},"ohi_out":{"f":"232099895","t":"CoC5 - OHI - Di Luar Rentang","g":"944151013"},"ohi_kuat":{"f":"410655491","t":"CoC5 - OHI - Terlalu Kuat (> -18)","g":"944151013"},"ohi_lemah":{"f":"2004587061","t":"CoC5 - OHI - Lemah (\u003c -23)","g":"944151013"},"ohi_invalid":{"f":"1771360672","t":"CoC5 - OHI - ONT Not Online","g":"944151013"},"usage_ok":{"f":"1323950835","t":"CoC5 - Service Usage - Digunakan","g":"944151013"},"usage_low":{"f":"1006447555","t":"CoC5 - Service Usage - Tidak Digunakan","g":"944151013"},"usage_low_ont":{"f":"730376581","t":"CoC5 - Service Usage - Tidak Digunakan (ONT Not Online)","g":"944151013"},"usage_low_stop":{"f":"190748394","t":"CoC5 - Service Usage - Tidak Digunakan (Online / Stop)","g":"944151013"},"usage_low_online":{"f":"1762928017","t":"CoC5 - Service Usage - Tidak Digunakan (Online, Usage \u003c 1 MB)","g":"944151013"},"ssid_ok":{"f":"2075893692","t":"CoC5 - Single SSID - Sesuai","g":"944151013"},"ssid_psb":{"f":"519128456","t":"CoC5 - Single SSID - Sukses Saat PSB","g":"944151013"},"ssid_autoconfig":{"f":"917346682","t":"CoC5 - Single SSID - Sukses Autoconfig","g":"944151013"},"ssid_5g":{"f":"1449689898","t":"CoC5 - Single SSID - Menggunakan SSID 5G Sendiri","g":"944151013"},"ssid_belum":{"f":"2063021180","t":"CoC5 - Single SSID - Belum Sesuai","g":"944151013"},"ssid_final":{"f":"1191894064","t":"CoC5 - Single SSID - Gagal Single SSID Autoconfig","g":"944151013"},"ssid_retry":{"f":"602330093","t":"CoC5 - Single SSID - Gagal Single SSID Ulang Autoconfig","g":"944151013"},"ssid_axiros":{"f":"191245419","t":"CoC5 - Single SSID - Gagal swing dari Axiros","g":"944151013"},"cp_H+3":{"f":"903530846","t":"CoC5 - Checkpoint H+3","g":"944151013"},"cp_H+15":{"f":"2023602832","t":"CoC5 - Checkpoint H+15","g":"944151013"},"cp_H+30":{"f":"141437799","t":"CoC5 - Checkpoint H+30","g":"944151013"},"cp_H+45":{"f":"1261101430","t":"CoC5 - Checkpoint H+45","g":"944151013"},"cp_H+60":{"f":"1554172591","t":"CoC5 - Checkpoint H+60","g":"944151013"},"ohi_st:DYING_GASP":{"f":"562380701","t":"CoC5 - OHI - DYING GASP","g":"944151013"},"ohi_st:LOS":{"f":"648473343","t":"CoC5 - OHI - LOS","g":"944151013"},"usage_low_st:LOS":{"f":"260134100","t":"CoC5 - Service Usage - Tidak Digunakan (LOS)","g":"944151013"},"usage_low_st:DYING_GASP":{"f":"696737356","t":"CoC5 - Service Usage - Tidak Digunakan (DYING GASP)","g":"944151013"},"ohi_st:OFFLINE":{"f":"956782076","t":"CoC5 - OHI - OFFLINE","g":"944151013"},"ohi_st:UNKNOWN":{"f":"992570049","t":"CoC5 - OHI - UNKNOWN","g":"944151013"},"ohi_st:NONE":{"f":"1582527141","t":"CoC5 - OHI - -","g":"944151013"},"sto:BKO":{"f":"1224304206","t":"CoC5 - STO - BKO","g":"944151013"},"sto:BKO:online":{"f":"17879202","t":"CoC5 - STO - BKO - Online","g":"944151013"},"sto:BKO:ont_not_online":{"f":"199756794","t":"CoC5 - STO - BKO - ONT Not Online","g":"944151013"},"sto:BKO:ohi_bad":{"f":"770637144","t":"CoC5 - STO - BKO - OHI Tidak Sesuai","g":"944151013"},"sto:BKO:ssid_bad":{"f":"1990484595","t":"CoC5 - STO - BKO - Single SSID Belum Sesuai","g":"944151013"},"sto:BKO:ssid_ok":{"f":"520886561","t":"CoC5 - STO - BKO - Single SSID Sesuai","g":"944151013"},"sto:JMB":{"f":"798585564","t":"CoC5 - STO - JMB","g":"944151013"},"sto:JMB:online":{"f":"1444282545","t":"CoC5 - STO - JMB - Online","g":"944151013"},"sto:JMB:ont_not_online":{"f":"557220154","t":"CoC5 - STO - JMB - ONT Not Online","g":"944151013"},"sto:JMB:ohi_bad":{"f":"904012127","t":"CoC5 - STO - JMB - OHI Tidak Sesuai","g":"944151013"},"sto:JMB:ssid_bad":{"f":"2001451281","t":"CoC5 - STO - JMB - Single SSID Belum Sesuai","g":"944151013"},"sto:JMB:ssid_ok":{"f":"32308118","t":"CoC5 - STO - JMB - Single SSID Sesuai","g":"944151013"},"sto:JMI":{"f":"824895445","t":"CoC5 - STO - JMI","g":"944151013"},"sto:JMI:online":{"f":"650869710","t":"CoC5 - STO - JMI - Online","g":"944151013"},"sto:JMI:ont_not_online":{"f":"224099941","t":"CoC5 - STO - JMI - ONT Not Online","g":"944151013"},"sto:JMI:ohi_bad":{"f":"1557197635","t":"CoC5 - STO - JMI - OHI Tidak Sesuai","g":"944151013"},"sto:JMI:ssid_bad":{"f":"1059763337","t":"CoC5 - STO - JMI - Single SSID Belum Sesuai","g":"944151013"},"sto:JMI:ssid_ok":{"f":"1263475800","t":"CoC5 - STO - JMI - Single SSID Sesuai","g":"944151013"},"sto:KOA":{"f":"1674856298","t":"CoC5 - STO - KOA","g":"944151013"},"sto:KOA:online":{"f":"327299739","t":"CoC5 - STO - KOA - Online","g":"944151013"},"sto:KOA:ont_not_online":{"f":"1913515715","t":"CoC5 - STO - KOA - ONT Not Online","g":"944151013"},"sto:KOA:ohi_bad":{"f":"50807055","t":"CoC5 - STO - KOA - OHI Tidak Sesuai","g":"944151013"},"sto:KOA:ssid_bad":{"f":"1806676189","t":"CoC5 - STO - KOA - Single SSID Belum Sesuai","g":"944151013"},"sto:KOA:ssid_ok":{"f":"1360093470","t":"CoC5 - STO - KOA - Single SSID Sesuai","g":"944151013"},"sto:KTL":{"f":"141081960","t":"CoC5 - STO - KTL","g":"944151013"},"sto:KTL:online":{"f":"297627494","t":"CoC5 - STO - KTL - Online","g":"944151013"},"sto:KTL:ont_not_online":{"f":"240132542","t":"CoC5 - STO - KTL - ONT Not Online","g":"944151013"},"sto:KTL:ohi_bad":{"f":"1962301899","t":"CoC5 - STO - KTL - OHI Tidak Sesuai","g":"944151013"},"sto:KTL:ssid_bad":{"f":"938237663","t":"CoC5 - STO - KTL - Single SSID Belum Sesuai","g":"944151013"},"sto:KTL:ssid_ok":{"f":"1477067216","t":"CoC5 - STO - KTL - Single SSID Sesuai","g":"944151013"},"sto:MAB":{"f":"1641393166","t":"CoC5 - STO - MAB","g":"944151013"},"sto:MAB:online":{"f":"1147229411","t":"CoC5 - STO - MAB - Online","g":"944151013"},"sto:MAB:ont_not_online":{"f":"300431054","t":"CoC5 - STO - MAB - ONT Not Online","g":"944151013"},"sto:MAB:ohi_bad":{"f":"962826485","t":"CoC5 - STO - MAB - OHI Tidak Sesuai","g":"944151013"},"sto:MAB:ssid_bad":{"f":"99174748","t":"CoC5 - STO - MAB - Single SSID Belum Sesuai","g":"944151013"},"sto:MAB:ssid_ok":{"f":"1030524129","t":"CoC5 - STO - MAB - Single SSID Sesuai","g":"944151013"},"sto:MBN":{"f":"254082554","t":"CoC5 - STO - MBN","g":"944151013"},"sto:MBN:online":{"f":"843318101","t":"CoC5 - STO - MBN - Online","g":"944151013"},"sto:MBN:ont_not_online":{"f":"721079425","t":"CoC5 - STO - MBN - ONT Not Online","g":"944151013"},"sto:MBN:ohi_bad":{"f":"939750417","t":"CoC5 - STO - MBN - OHI Tidak Sesuai","g":"944151013"},"sto:MBN:ssid_bad":{"f":"1697241469","t":"CoC5 - STO - MBN - Single SSID Belum Sesuai","g":"944151013"},"sto:MBN:ssid_ok":{"f":"1228725088","t":"CoC5 - STO - MBN - Single SSID Sesuai","g":"944151013"},"sto:MND":{"f":"479367680","t":"CoC5 - STO - MND","g":"944151013"},"sto:MND:online":{"f":"171709929","t":"CoC5 - STO - MND - Online","g":"944151013"},"sto:MND:ont_not_online":{"f":"1689370255","t":"CoC5 - STO - MND - ONT Not Online","g":"944151013"},"sto:MND:ohi_bad":{"f":"452733959","t":"CoC5 - STO - MND - OHI Tidak Sesuai","g":"944151013"},"sto:MND:ssid_bad":{"f":"1710347844","t":"CoC5 - STO - MND - Single SSID Belum Sesuai","g":"944151013"},"sto:MND:ssid_ok":{"f":"159604766","t":"CoC5 - STO - MND - Single SSID Sesuai","g":"944151013"},"sto:MRO":{"f":"665976033","t":"CoC5 - STO - MRO","g":"944151013"},"sto:MRO:online":{"f":"879523372","t":"CoC5 - STO - MRO - Online","g":"944151013"},"sto:MRO:ont_not_online":{"f":"2100213114","t":"CoC5 - STO - MRO - ONT Not Online","g":"944151013"},"sto:MRO:ohi_bad":{"f":"1894707897","t":"CoC5 - STO - MRO - OHI Tidak Sesuai","g":"944151013"},"sto:MRO:ssid_bad":{"f":"1188275573","t":"CoC5 - STO - MRO - Single SSID Belum Sesuai","g":"944151013"},"sto:MRO:ssid_ok":{"f":"1288773682","t":"CoC5 - STO - MRO - Single SSID Sesuai","g":"944151013"},"sto:MUR":{"f":"1092816603","t":"CoC5 - STO - MUR","g":"944151013"},"sto:MUR:online":{"f":"2068442813","t":"CoC5 - STO - MUR - Online","g":"944151013"},"sto:MUR:ont_not_online":{"f":"649295212","t":"CoC5 - STO - MUR - ONT Not Online","g":"944151013"},"sto:MUR:ohi_bad":{"f":"896714876","t":"CoC5 - STO - MUR - OHI Tidak Sesuai","g":"944151013"},"sto:MUR:ssid_bad":{"f":"1515369824","t":"CoC5 - STO - MUR - Single SSID Belum Sesuai","g":"944151013"},"sto:MUR:ssid_ok":{"f":"1080360744","t":"CoC5 - STO - MUR - Single SSID Sesuai","g":"944151013"},"sto:PAP":{"f":"680129730","t":"CoC5 - STO - PAP","g":"944151013"},"sto:PAP:online":{"f":"690648298","t":"CoC5 - STO - PAP - Online","g":"944151013"},"sto:PAP:ont_not_online":{"f":"1993118235","t":"CoC5 - STO - PAP - ONT Not Online","g":"944151013"},"sto:PAP:ohi_bad":{"f":"1275785055","t":"CoC5 - STO - PAP - OHI Tidak Sesuai","g":"944151013"},"sto:PAP:ssid_bad":{"f":"1160743474","t":"CoC5 - STO - PAP - Single SSID Belum Sesuai","g":"944151013"},"sto:PAP:ssid_ok":{"f":"1183392748","t":"CoC5 - STO - PAP - Single SSID Sesuai","g":"944151013"},"sto:PKB":{"f":"2087549408","t":"CoC5 - STO - PKB","g":"944151013"},"sto:PKB:online":{"f":"2069059309","t":"CoC5 - STO - PKB - Online","g":"944151013"},"sto:PKB:ont_not_online":{"f":"1153306821","t":"CoC5 - STO - PKB - ONT Not Online","g":"944151013"},"sto:PKB:ohi_bad":{"f":"1908945281","t":"CoC5 - STO - PKB - OHI Tidak Sesuai","g":"944151013"},"sto:PKB:ssid_bad":{"f":"675226721","t":"CoC5 - STO - PKB - Single SSID Belum Sesuai","g":"944151013"},"sto:PKB:ssid_ok":{"f":"1196745673","t":"CoC5 - STO - PKB - Single SSID Sesuai","g":"944151013"},"sto:RBB":{"f":"65147516","t":"CoC5 - STO - RBB","g":"944151013"},"sto:RBB:online":{"f":"929742170","t":"CoC5 - STO - RBB - Online","g":"944151013"},"sto:RBB:ont_not_online":{"f":"607267348","t":"CoC5 - STO - RBB - ONT Not Online","g":"944151013"},"sto:RBB:ohi_bad":{"f":"1183782833","t":"CoC5 - STO - RBB - OHI Tidak Sesuai","g":"944151013"},"sto:RBB:ssid_bad":{"f":"995484213","t":"CoC5 - STO - RBB - Single SSID Belum Sesuai","g":"944151013"},"sto:RBB:ssid_ok":{"f":"1615544837","t":"CoC5 - STO - RBB - Single SSID Sesuai","g":"944151013"},"sto:SPN":{"f":"1715433723","t":"CoC5 - STO - SPN","g":"944151013"},"sto:SPN:online":{"f":"1762255979","t":"CoC5 - STO - SPN - Online","g":"944151013"},"sto:SPN:ont_not_online":{"f":"927605646","t":"CoC5 - STO - SPN - ONT Not Online","g":"944151013"},"sto:SPN:ohi_bad":{"f":"74549581","t":"CoC5 - STO - SPN - OHI Tidak Sesuai","g":"944151013"},"sto:SPN:ssid_bad":{"f":"1913590396","t":"CoC5 - STO - SPN - Single SSID Belum Sesuai","g":"944151013"},"sto:SPN:ssid_ok":{"f":"690448755","t":"CoC5 - STO - SPN - Single SSID Sesuai","g":"944151013"},"sto:SRJ":{"f":"2005459014","t":"CoC5 - STO - SRJ","g":"944151013"},"sto:SRJ:online":{"f":"1932668763","t":"CoC5 - STO - SRJ - Online","g":"944151013"},"sto:SRJ:ont_not_online":{"f":"1049814008","t":"CoC5 - STO - SRJ - ONT Not Online","g":"944151013"},"sto:SRJ:ohi_bad":{"f":"1805249806","t":"CoC5 - STO - SRJ - OHI Tidak Sesuai","g":"944151013"},"sto:SRJ:ssid_bad":{"f":"763367304","t":"CoC5 - STO - SRJ - Single SSID Belum Sesuai","g":"944151013"},"sto:SRJ:ssid_ok":{"f":"642590988","t":"CoC5 - STO - SRJ - Single SSID Sesuai","g":"944151013"},"sto:TTJ":{"f":"2130620725","t":"CoC5 - STO - TTJ","g":"944151013"},"sto:TTJ:online":{"f":"2003208449","t":"CoC5 - STO - TTJ - Online","g":"944151013"},"sto:TTJ:ont_not_online":{"f":"211104096","t":"CoC5 - STO - TTJ - ONT Not Online","g":"944151013"},"sto:TTJ:ohi_bad":{"f":"2036468606","t":"CoC5 - STO - TTJ - OHI Tidak Sesuai","g":"944151013"},"sto:TTJ:ssid_bad":{"f":"611433407","t":"CoC5 - STO - TTJ - Single SSID Belum Sesuai","g":"944151013"},"sto:TTJ:ssid_ok":{"f":"892353175","t":"CoC5 - STO - TTJ - Single SSID Sesuai","g":"944151013"},"prog:open_awal":{"f":"390581324","t":"Progress - Open Awal","g":"1188688226"},"prog:open_akhir":{"f":"1807710249","t":"Progress - Open Akhir","g":"1188688226"},"prog:baru":{"f":"962429040","t":"Progress - Masuk Baru","g":"1188688226"},"prog:baru_usage":{"f":"520320185","t":"Progress - Masuk Baru - Usage","g":"1188688226"},"prog:baru_ssid":{"f":"817767590","t":"Progress - Masuk Baru - SSID","g":"1188688226"},"prog:baru_ohi":{"f":"438287681","t":"Progress - Masuk Baru - OHI","g":"1188688226"},"prog:reopen":{"f":"995637979","t":"Progress - Reopen","g":"1188688226"},"prog:selesai":{"f":"875387190","t":"Progress - Selesai","g":"1188688226"},"prog:selesai_usage":{"f":"1584559980","t":"Progress - Selesai - Usage","g":"1188688226"},"prog:selesai_ohi":{"f":"552231532","t":"Progress - Selesai - OHI","g":"1188688226"},"prog:selesai_ssid":{"f":"463378548","t":"Progress - Selesai - SSID","g":"1188688226"},"prog:carry":{"f":"544565338","t":"Progress - Carry-over","g":"1188688226"}}};
   var els = document.querySelectorAll('[data-fv]');
   for (var i = 0; i < els.length; i++) {
     var el = els[i];
     var v = FV.v[el.getAttribute('data-fv')];
     if (!v || !v.f) continue;
-    var u = 'https://docs.google.com/spreadsheets/d/' + encodeURIComponent(FV.s) + '/edit?usp=sharing&gid=' + encodeURIComponent(FV.g) + '&fvid=' + encodeURIComponent(v.f);
+    var u = 'https://docs.google.com/spreadsheets/d/' + encodeURIComponent(FV.s) + '/edit?usp=sharing&gid=' + encodeURIComponent(v.g || FV.g) + '&fvid=' + encodeURIComponent(v.f);
     el.setAttribute('data-fv-url', u);
     el.setAttribute('role', 'link');
     el.setAttribute('tabindex', '0');
