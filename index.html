@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard CoC-5 H+60 — 2026-12-19</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #EEF1F6; color: #162033; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  .topbar { background: linear-gradient(135deg, #0B2265 0%, #12317d 100%); color: #fff; border-bottom: 5px solid #C8102E; }
+  .topbar-inner { max-width: 1120px; margin: 0 auto; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 12px; min-width: 250px; }
+  .badge { background: #C8102E; color: #fff; font-weight: 900; font-size: 20px; padding: 7px 13px; border-radius: 9px; letter-spacing: .2px; }
+  .t1 { font-size: 12px; font-weight: 800; letter-spacing: 1.1px; color: #C9D6F5; text-transform: uppercase; }
+  .t2 { font-size: 21px; font-weight: 900; line-height: 1.15; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); color: #E8EEFF; border-radius: 999px; padding: 6px 11px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #55d98b; display: inline-block; box-shadow: 0 0 0 3px rgba(85,217,139,.18); }
+  select { appearance: auto; background: #fff; color: #101828; border: 1px solid #D5DDEB; border-radius: 9px; padding: 8px 10px; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .btn { background: #fff; color: #0B2265; border: 0; border-radius: 9px; padding: 8px 12px; font-size: 13px; font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap; }
+  .btn:hover { background: #EEF3FF; }
+  .meta { max-width: 1120px; margin: 14px auto 0; padding: 0 20px; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
+  .meta .date { font-size: 18px; font-weight: 900; color: #0B2265; }
+  .meta .sub { font-size: 12px; color: #637086; margin-top: 3px; }
+  .source-note { font-size: 11.5px; color: #637086; text-align: right; line-height: 1.5; }
+  .source-note b { color: #0B2265; }
+  .viewport { max-width: 1120px; margin: 12px auto 0; padding: 0 20px 26px; }
+  .frame-wrap { position: relative; max-width: 1080px; margin: 0 auto; overflow: hidden; border-radius: 14px; box-shadow: 0 8px 28px rgba(11,34,101,.12); background: #F4F6FA; }
+  #reportFrame { display: block; width: 1080px; border: 0; background: #F4F6FA; transform-origin: top left; }
+  .loading { padding: 24px; text-align: center; color: #637086; font-size: 13px; }
+  footer { background: #fff; border-top: 1px solid #DCE2EE; color: #637086; font-size: 12px; }
+  .footer-inner { max-width: 1120px; margin: 0 auto; padding: 13px 20px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .footer-inner b { color: #0B2265; }
+  @media (max-width: 700px) {
+    .topbar-inner { padding: 13px 14px; }
+    .t2 { font-size: 17px; }
+    .meta, .viewport { padding-left: 14px; padding-right: 14px; }
+    .source-note { text-align: left; }
+    .footer-inner { padding: 12px 14px; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="badge">CoC-5</span>
+      <div>
+        <div class="t1">Customer Onboarding Checkpoint</div>
+        <div class="t2">Report Harian No Inet PSB 60 Hari Terakhir</div>
+      </div>
+    </div>
+    <div class="controls">
+      <span class="pill"><span class="dot"></span> Dashboard Publik · Ringkasan</span>
+      <select id="dateSel" aria-label="Pilih tanggal report"><option value="2026-12-19" selected>19/12/2026 · terbaru</option><option value="2026-12-18">18/12/2026</option><option value="2026-12-17">17/12/2026</option></select>
+      <a class="btn" id="pngLink" href="reports/2026-12-19.png" target="_blank" rel="noopener">Buka PNG</a>
+      <button class="btn" id="refreshBtn" type="button">Muat ulang</button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="meta">
+    <div>
+      <div class="date" id="dateTitle">Sabtu, 19 Desember 2026</div>
+      <div class="sub" id="dateSub">PS 60 hari · Data terbaru: 2026-12-19 · Update halaman: 2026-12-20 21:27 WIB</div>
+    </div>
+    <div class="source-note">
+      Sumber: Data KPRO (AG=COMPWORK) · DBACCESS · ACS · <b>Gladius</b><br>
+      Halaman publik ini hanya memuat ringkasan dashboard.
+    </div>
+  </div>
+  <div class="viewport">
+    <div class="frame-wrap" id="frameWrap">
+      <div class="loading" id="loading">Memuat dashboard 19/12/2026…</div>
+      <iframe id="reportFrame" title="Dashboard CoC-5 H+60 2026-12-19" src="reports/2026-12-19.html"></iframe>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div><b>CoC-5 H+60 Dashboard</b> · Hanya ringkasan agregat; tidak memuat data pelanggan atau nomor inet.</div>
+    <div>Auto-refresh cek versi terbaru tiap 5 menit.</div>
+  </div>
+</footer>
+<script>
+(function () {
+  var dates = ["2026-12-19","2026-12-18","2026-12-17"];
+  var dateLong = {"2026-12-19":"Sabtu, 19 Desember 2026","2026-12-18":"Jumat, 18 Desember 2026","2026-12-17":"Kamis, 17 Desember 2026"};
+  var latest = "2026-12-19";
+  var updatedAt = "2026-12-20 21:27";
+  var frame = document.getElementById('reportFrame');
+  var wrap = document.getElementById('frameWrap');
+  var loading = document.getElementById('loading');
+  var sel = document.getElementById('dateSel');
+  var pngLink = document.getElementById('pngLink');
+  var dateTitle = document.getElementById('dateTitle');
+  var dateSub = document.getElementById('dateSub');
+  function fit() {
+    var w = wrap.clientWidth || 1080;
+    var s = Math.min(1, w / 1080);
+    frame.style.transform = 'scale(' + s + ')';
+    frame.style.transformOrigin = 'top left';
+    var h = 1400;
+    try {
+      var doc = frame.contentDocument || (frame.contentWindow && frame.contentWindow.document);
+      if (doc && doc.documentElement) h = Math.max(doc.documentElement.scrollHeight || 0, doc.body ? doc.body.scrollHeight || 0 : 0, 900);
+    } catch (e) {}
+    frame.style.height = h + 'px';
+    wrap.style.height = Math.ceil(h * s) + 'px';
+    if (loading) loading.style.display = 'none';
+  }
+  function loadDate(d) {
+    if (!d || !dates.includes(d)) return;
+    loading.style.display = 'block';
+    loading.textContent = 'Memuat dashboard ' + d.split('-').reverse().join('/') + '…';
+    frame.onload = function () { setTimeout(fit, 80); setTimeout(fit, 400); };
+    frame.src = 'reports/' + d + '.html';
+    pngLink.href = 'reports/' + d + '.png';
+    pngLink.textContent = 'Buka PNG ' + d.split('-').reverse().join('/');
+    dateTitle.textContent = dateLong[d] || d;
+    dateSub.textContent = 'PS 60 hari · Data report: ' + d + (d === latest ? ' · versi terbaru' : ' · arsip') + ' · Update halaman: ' + updatedAt + ' WIB';
+    try { history.replaceState(null, '', d === latest ? location.pathname : '?date=' + d); } catch (e) {}
+  }
+  sel.addEventListener('change', function () { loadDate(sel.value); });
+  document.getElementById('refreshBtn').addEventListener('click', function () { location.reload(); });
+  window.addEventListener('resize', function () { setTimeout(fit, 40); });
+  var qs = new URLSearchParams(location.search).get('date');
+  if (qs && dates.includes(qs) && qs !== latest) { sel.value = qs; loadDate(qs); } else {
+    frame.onload = function () { setTimeout(fit, 80); setTimeout(fit, 400); };
+    setTimeout(fit, 100);
+  }
+  // Live check: kalau ada report lebih baru, muat ulang halaman.
+  setInterval(function () {
+    fetch('latest.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (j && (j.date !== latest || j.updated_at !== updatedAt)) location.reload();
+    }).catch(function () {});
+  }, 300000);
+})();
+</script>
+</body>
+</html>
